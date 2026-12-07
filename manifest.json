@@ -1,0 +1,8 @@
+{
+  "name": "ISPR Satellite Monitoring Command",
+  "short_name": "ISPR SAT C2",
+  "start_url": "./bangladesh_sat_monitor.html",
+  "display": "standalone",
+  "background_color": "#040812",
+  "theme_color": "#0ea5e9"
+}

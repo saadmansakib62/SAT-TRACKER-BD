@@ -1,0 +1,3 @@
+FROM nginx:alpine
+COPY bangladesh_sat_monitor.html /usr/share/nginx/html/index.html
+EXPOSE 80
